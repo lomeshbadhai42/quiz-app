@@ -23,5 +23,7 @@ CREATE TABLE results (
 -- Sample Questions
 INSERT INTO questions (question, option1, option2, option3, option4, correct_option) VALUES
 ('What is the capital of India?', 'Mumbai', 'Delhi', 'Chennai', 'Kolkata', 2),
-('2 + 2 = ?', '3', '4', '5', '6', 2),
-('Which language runs in browser?', 'Java', 'C', 'Python', 'JavaScript', 4);
+('DNS Stands for ?', 'Domain Not System', 'Domain Name Sytem', 'Dynamic Name System', 'None of theabove', 2),
+('Which language runs in browser?', 'Java', 'C', 'Python', 'JavaScript', 4),
+('Who is the prime minister of India','Narendra Modi','Rajnanth singh','Dropati Murmu','Rahul Gandhi',1),
+('Which is not a programming language','java','google','python','c++');
